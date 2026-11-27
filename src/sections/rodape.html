@@ -4,25 +4,26 @@
       <span class="ponto ponto--vivo" aria-hidden="true"></span>
       <span>RDS Grupo</span>
     </a>
-    <nav class="rodape__cols" aria-label="Rodapé">
+    <nav class="rodape__cols" aria-label="{{rodape.rotulo}}">
       <div class="rodape__col">
-        <p class="rodape__titulo">Empresas</p>
+        <p class="rodape__titulo">{{rodape.empresas}}</p>
         <span class="rodape__item">RDS Tech</span>
         <a class="link" href="https://rds3d.com.br" target="_blank" rel="noopener">RDS 3D</a>
         <span class="rodape__item">RDS Travel</span>
         <span class="rodape__item">Regentia</span>
       </div>
       <div class="rodape__col">
-        <p class="rodape__titulo">Grupo</p>
-        <a class="link" href="#regioes">O grupo</a>
-        <a class="link" href="#contato">Contato</a>
+        <p class="rodape__titulo">{{rodape.grupo}}</p>
+        <a class="link" href="#regioes">{{nav.grupo}}</a>
+        <a class="link" href="#contato">{{nav.contato}}</a>
+        <a class="link" href="mailto:{{email}}">{{email}}</a>
       </div>
     </nav>
   </div>
   <div class="rodape__base">
-    <p class="rodape__legal"><span>© 2026 RDS Grupo</span></p>
+    <p class="rodape__legal"><span>© 2026 RDS Grupo</span> <span class="rodape__sep" aria-hidden="true">·</span> <span>CNPJ {{cnpj}}</span></p>
     <div class="rodape__base-links">
-      <a class="link" href="#topo">Voltar ao topo</a>
+      <a class="link" href="#topo">{{rodape.topo}}</a>
     </div>
   </div>
   <p class="palavra rodape__palavra" aria-hidden="true" data-palavra>RDS Grupo</p>

@@ -1,23 +1,25 @@
 <header class="nav" data-nav>
-  <nav class="nav__grupo nav__grupo--esq" aria-label="Seções">
-    <a class="link" href="#marcas">Empresas</a>
-    <a class="link" href="#regioes">O grupo</a>
+  <nav class="nav__grupo nav__grupo--esq" aria-label="{{nav.secoes}}">
+    <a class="link" href="#marcas">{{nav.empresas}}</a>
+    <a class="link" href="#regioes">{{nav.grupo}}</a>
   </nav>
-  <a class="nav__marca" href="#topo" aria-label="RDS Grupo, voltar ao topo"><span class="nav__ponto" aria-hidden="true"></span><img class="nav__logo" src="marca/rds-grupo-horizontal-negativo.svg" alt="RDS Grupo" width="145" height="30"></a>
+  <a class="nav__marca" href="#topo" aria-label="{{nav.topo}}"><span class="nav__ponto" aria-hidden="true"></span><img class="nav__logo" src="{{raiz}}marca/rds-grupo-horizontal-negativo.svg" alt="RDS Grupo" width="145" height="30"></a>
   <div class="nav__grupo nav__grupo--dir">
-    <a class="link" href="#contato">Contato</a>
+    <a class="link" href="#contato">{{nav.contato}}</a>
+    {{idiomas}}
   </div>
-  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="rola" data-texto="Menu">Menu</span></button>
+  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-abrir="{{menu.abrir}}" data-fechar="{{menu.fechar}}"><span class="rola" data-texto="{{menu.abrir}}">{{menu.abrir}}</span></button>
 </header>
 
 <!-- o menu de tela cheia do celular (abre pelo botão Menu da nav) -->
 <div class="menu" id="menu" hidden>
-  <nav class="menu__links" aria-label="Menu">
-    <a class="menu__link" href="#marcas"><span>Empresas</span></a>
-    <a class="menu__link" href="#regioes"><span>O grupo</span></a>
-    <a class="menu__link" href="#contato"><span>Contato</span></a>
+  <nav class="menu__links" aria-label="{{menu.abrir}}">
+    <a class="menu__link" href="#marcas"><span>{{nav.empresas}}</span></a>
+    <a class="menu__link" href="#regioes"><span>{{nav.grupo}}</span></a>
+    <a class="menu__link" href="#contato"><span>{{nav.contato}}</span></a>
   </nav>
   <div class="menu__pe">
     <span class="t-rotulo">RDS Grupo</span>
+    {{idiomas}}
   </div>
 </div>

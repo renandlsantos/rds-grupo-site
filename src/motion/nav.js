@@ -36,7 +36,7 @@ export function iniciarNav() {
     menu.hidden = false;
     requestAnimationFrame(() => requestAnimationFrame(() => menu.classList.add('is-aberto')));
     botao.setAttribute('aria-expanded', 'true');
-    trocarRotulo('Fechar');
+    trocarRotulo(botao.dataset.fechar || 'Fechar');
     nav.classList.remove('is-escondida');
     document.documentElement.classList.add('menu-aberto');
     lenis?.stop();
@@ -44,7 +44,7 @@ export function iniciarNav() {
   function fechar(foco = true) {
     menu.classList.remove('is-aberto');
     botao.setAttribute('aria-expanded', 'false');
-    trocarRotulo('Menu');
+    trocarRotulo(botao.dataset.abrir || 'Menu');
     document.documentElement.classList.remove('menu-aberto');
     lenis?.start();
     setTimeout(() => { if (!menu.classList.contains('is-aberto')) menu.hidden = true; }, 460);

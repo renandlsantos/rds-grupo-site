@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="{{lang}}" data-raiz="{{raiz}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{meta.titulo}}</title>
+  <meta name="description" content="{{meta.descricao}}">
+  <meta name="theme-color" content="#231F20">
+  {{alternates}}
+  <link rel="icon" href="{{raiz}}favicon.ico" sizes="48x48">
+  <link rel="icon" href="{{raiz}}favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{raiz}}apple-touch-icon.png">
+  <link rel="manifest" href="{{raiz}}site.webmanifest">
+  <!-- primeira pintura: nunca a página crua. O fundo liga aqui; a folha do site vem em <link>. Nada transiciona até a
+       página assentar. -->
+  <style>
+    html { background: #231F20; }
+    body { margin: 0; }
+    html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }
+  </style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">{{pular}}</a>
+
+  <!-- camada fixa do globo: atrás do conteúdo, na frente das palavras gigantes -->
+  <canvas class="globo" aria-hidden="true"></canvas>
+  <!-- Os pontos que acendem no globo (src/motion/globo.js), em latitude e longitude; o nome é só para quem edita. -->
+  <ol class="globo__regioes" hidden>
+    <li data-lat="-23.5" data-lon="-46.6">São Paulo</li>
+    <li data-lat="-22.9" data-lon="-43.2">Rio de Janeiro</li>
+    <li data-lat="-19.9" data-lon="-43.9">Belo Horizonte</li>
+    <li data-lat="-25.4" data-lon="-49.3">Curitiba</li>
+  </ol>
+
+  <!-- @secao nav -->
+
+  <main id="conteudo">
+
+    <!-- @secao hero -->
+
+    <!-- @secao regioes -->
+
+    <!-- @secao marcas -->
+
+    <!-- @secao fecho -->
+  </main>
+
+  <!-- @secao rodape -->
+
+  <div class="barra" aria-hidden="true"><span class="barra__polegar"></span></div>
+
+  <svg class="filtros" aria-hidden="true" width="0" height="0">
+    <filter id="borrao-x" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0 0"/>
+    </filter>
+  </svg>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

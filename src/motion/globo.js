@@ -22,7 +22,8 @@ export const PAPEIS = { cai: indice('cai', 7), assume: indice('assume', 8), voa:
 
 // caminho de arquivo no JS vai pela base do site: "/textures/..." quebraria o site publicado numa subpasta
 // (o Vite só reescreve os caminhos do HTML e do CSS)
-const BASE = import.meta.env.BASE_URL;
+// a página em /en/ e /es/ aponta para a raiz pelo data-raiz do <html>
+const BASE = document.documentElement.dataset.raiz || import.meta.env.BASE_URL;
 
 const RAD = Math.PI / 180;
 

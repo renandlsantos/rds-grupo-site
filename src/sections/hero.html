@@ -1,17 +1,17 @@
 <!-- 1. HERO -->
 <section class="hero" id="topo" data-secao="hero">
-  <p class="palavra hero__palavra" aria-hidden="true" data-palavra>Grupo</p>
+  <p class="palavra hero__palavra" aria-hidden="true" data-palavra>{{hero.palavra}}</p>
   <h1 class="hero__lead">
-    <span class="linha"><span>O RDS Grupo reúne</span></span>
-    <span class="linha"><span>três empresas e uma comunidade.</span></span>
+    <span class="linha"><span>{{hero.l1}}</span></span>
+    <span class="linha"><span>{{hero.l2}}</span></span>
   </h1>
   <p class="hero__preco">
-    <span class="linha"><span>Tecnologia, impressão 3D, viagens,</span></span>
-    <span class="linha"><span>e uma comunidade de educação em IA.</span></span>
+    <span class="linha"><span>{{hero.p1}}</span></span>
+    <span class="linha"><span>{{hero.p2}}</span></span>
   </p>
   <div class="hero__acoes">
-    <a class="botao" href="#marcas"><span class="rola" data-texto="Conheça as empresas">Conheça as empresas</span></a>
-    <a class="botao-seta" href="#marcas" aria-label="Ver as empresas">
+    <a class="botao" href="#marcas"><span class="rola" data-texto="{{hero.botao}}">{{hero.botao}}</span></a>
+    <a class="botao-seta" href="#marcas" aria-label="{{hero.seta}}">
       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg>
       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5 16.5 10 11 15.5"/></svg>
     </a>
