@@ -1,0 +1,10 @@
+node_modules/
+dist/
+_teste/
+_prints/
+arquivos/
+*.zip
+BRIEF-RDS-GRUPO.md
+fonte/
+.venv/
+.DS_Store

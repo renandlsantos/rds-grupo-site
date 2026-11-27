@@ -1,0 +1,10 @@
+/* Folha única do site, ligada no <head> do index.html (segura a primeira pintura até chegar).
+   Ordem: tokens (com a fonte), a base e uma folha por seção, na ordem da página. */
+@import 'lenis/dist/lenis.css';
+@import './tokens.css';
+@import './base.css';
+@import '../sections/nav.css';
+@import '../sections/hero.css';
+@import '../sections/regioes.css';
+@import '../sections/marcas.css';
+@import '../sections/fecho.css';
